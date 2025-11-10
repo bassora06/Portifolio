@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Italianno&display=swap');
+
+
+
+
+@theme {
+  --color-black-fosco: #2F2F2F;
+  --color-black-claro: #292929;
+  --bg-black-fosco: #2F2F2F;
+  --bg-black-claro: #292929;
+  --bg-orange: #FF7F50;
+  --color-orange: #FF7F50;
+  --color-gradient-blue: #0049f5;
+  --color-gradient-mid: #00b7ff;
+  --color-gradient-green: #00f55e;
+  --font-italliano: "Italianno", cursive;
+
+
+  --img-size-width: 210px;
+  --img-size-height: 223px;
+}
+
+@layer components {
+  .gradient-text:hover {
+    @apply bg-gradient-to-r from-gradient-blue to-gradient-green bg-clip-text text-transparent;
+  }
+  
+  .button {
+    @apply border-white border-4 mx-2 py-2 rounded-full w-40 h-12 font-bold;
+  }
+
+  .button:hover{
+    @apply bg-white text-black;
+  }
+  
+}
+
